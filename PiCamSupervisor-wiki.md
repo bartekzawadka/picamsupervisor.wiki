@@ -3,6 +3,7 @@ You may set up whole system to start video recording on any action that can be s
 
 ###Conceptual architecture
 
+![Concepual Architecture](https://drive.google.com/file/d/0B7MoHwkYW1ZEbElQb2JHWGxpaDg/view?usp=sharing)
 
 ##Hardware
 PiCamSupervisor consists of the following components:
